@@ -608,17 +608,41 @@ export default function App() {
       </a>
 
       {/* FOOTER */}
-      <footer
-        style={{
-          background: colors.white,
-          borderTop: `1px solid ${colors.border}`,
-          padding: "30px",
-          textAlign: "center",
-          color: colors.textLight,
-        }}
-      >
-        © 2026 {doctorConfig.name}
-      </footer>
+<footer
+  style={{
+    background: colors.white,
+    borderTop: `1px solid ${colors.border}`,
+    padding: "30px",
+    textAlign: "center",
+    color: colors.textLight,
+  }}
+>
+  <div
+    style={{
+      display: "flex",
+      flexDirection: "column",
+      gap: "12px",
+      alignItems: "center",
+    }}
+  >
+    <p style={{ margin: 0 }}>
+      © 2026 {doctorConfig.name}
+    </p>
+
+    <a
+      href="/privacy.html"
+      target="_blank"
+      rel="noreferrer"
+      style={{
+        color: colors.primary,
+        textDecoration: "none",
+        fontWeight: 600,
+      }}
+    >
+      Aviso de Privacidad
+    </a>
+  </div>
+</footer>
     </div>
   );
 }
